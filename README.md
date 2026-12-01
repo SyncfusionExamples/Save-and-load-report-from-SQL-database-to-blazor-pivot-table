@@ -35,17 +35,23 @@ This sample demonstrates how to persist Syncfusion [Blazor Pivot Table](https://
 
 **Visual Studio Code**
 
-1. Clone or download this repository.
-2. Open the repository folder in Visual Studio Code.
-3. Open the integrated terminal.
-4. Navigate to the `EFPivotTable` project directory.
-
-```bash
-dotnet restore
-dotnet run
-```
-
-5. Ensure the SQL Server connection is configured correctly before running the application.
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the directory containing `.csproj` file.
+4. Configure the SQL Server connection settings used by the sample.
+5. Create the required database objects described by the sample implementation.
+6. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+7. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+8. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
