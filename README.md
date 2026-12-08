@@ -25,13 +25,12 @@ This sample demonstrates how to persist Syncfusion [Blazor Pivot Table](https://
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file located in the `EFPivotTable` project. 
+2. Open the `EFPivotTable.sln` solution file in the repository root.
 3. Restore all NuGet packages.
 4. Set the `EFPivotTable` project as the startup project if required.
-5. Configure the SQL Server connection settings used by the sample.
-6. Create the required database objects described by the sample implementation.
-7. Build the solution.
-8. Run the application using `Ctrl+F5`.
+5. The sample uses the bundled `App_Data/NORTHWND.MDF` through SQL Server LocalDB by default. To use another SQL Server database, change `ConnectionStrings:DefaultConnection` in `appsettings.json`. The database needs a `ReportTable` table with `ReportName` and `Report` columns.
+6. Build the solution.
+7. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 

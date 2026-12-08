@@ -8,6 +8,9 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 builder.Services.AddSyncfusionBlazor();
 
+// Resolves |DataDirectory| in the connection string to the bundled App_Data folder.
+AppDomain.CurrentDomain.SetData("DataDirectory", Path.Combine(builder.Environment.ContentRootPath, "App_Data"));
+
 var app = builder.Build();
 app.UseRequestLocalization("en-US");
 
