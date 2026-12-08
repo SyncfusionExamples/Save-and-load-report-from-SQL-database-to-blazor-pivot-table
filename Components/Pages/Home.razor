@@ -1,4 +1,5 @@
-﻿@page "/"
+@page "/"
+@rendermode InteractiveServer
 
 @using System.Data
 @using Microsoft.Data.SqlClient;
@@ -28,6 +29,9 @@
 </SfPivotView>
 
 @code {
+    [Inject]
+    private IConfiguration Configuration { get; set; }
+
     SfPivotView<ProductDetails> PivotRef { get; set; }
 
     public List<ProductDetails> DataSource { get; set; }
@@ -160,8 +164,8 @@
     }
     private SqlConnection OpenConnection()
     {
-        // Replace with your own connection string.
-        string connectionString = @"<Enter your valid connection string here>";
+        // Set "ConnectionStrings:DefaultConnection" in appsettings.json to use your own SQL Server database.
+        string connectionString = Configuration.GetConnectionString("DefaultConnection");
         SqlConnection sqlConn = new SqlConnection(connectionString);
         sqlConn.Open();
         return sqlConn;

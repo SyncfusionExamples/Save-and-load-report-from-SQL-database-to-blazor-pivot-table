@@ -4,7 +4,7 @@
 
 This sample demonstrates how to persist Syncfusion [Blazor Pivot Table](https://www.syncfusion.com/blazor-components/blazor-pivot-table) reports in a SQL Server database and restore them at runtime. The implementation uses the `Microsoft.Data.SqlClient` package to connect to SQL Server and store Pivot Table report definitions, allowing users to save, load, rename, and manage report configurations across sessions. This approach is useful for enterprise reporting applications that require centralized report storage and consistent layouts for multiple users.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Pivot Table report-management functionality to save and retrieve report definitions from SQL Server.
 - Integrates `Microsoft.Data.SqlClient` for database connectivity and report persistence.
@@ -15,45 +15,46 @@ This sample demonstrates how to persist Syncfusion [Blazor Pivot Table](https://
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
-- SQL Server database
-- Microsoft.Data.SqlClient NuGet package
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+* SQL Server database
+* Microsoft.Data.SqlClient NuGet package
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
 1. Clone or download this repository.
-2. Open the solution file located in the `EFPivotTable` project. 
-3. Restore all NuGet packages.
-4. Set the `EFPivotTable` project as the startup project if required.
+2. Open the project (`EFPivotTable.csproj`) file.
+3. Restore the NuGet packages.
+5. The sample uses the bundled `App_Data/NORTHWND.MDF` through SQL Server LocalDB by default. To use another SQL Server database, change `ConnectionStrings:DefaultConnection` in `appsettings.json`. The database needs a `ReportTable` table with `ReportName` and `Report` columns.
+6. Run the project.
+
+**Visual Studio Code**:
+
+1. Clone or download this repository.
+2. Open the repository folder in Visual Studio Code.
+3. Open the integrated terminal.
+4. * Ensure that you are in the repository root directory where the `EFPivotTable.csproj` file is located.
 5. Configure the SQL Server connection settings used by the sample.
 6. Create the required database objects described by the sample implementation.
-7. Build the solution.
-8. Run the application using `Ctrl+F5`.
-
-**Visual Studio Code**
-
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Configure the SQL Server connection settings used by the sample.
-5. Create the required database objects described by the sample implementation.
-6. Restore the NuGet packages by running the following command:
+7. Restore the NuGet packages:
+   
    ```bash
    dotnet restore
    ```
-7. Build the application by running the following command:
+8. Build the application:
+   
    ```bash
    dotnet build
    ```
-8. Run the application by executing the following command:
+8. Run the application:
+   
    ```bash
    dotnet run
    ```
 
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
